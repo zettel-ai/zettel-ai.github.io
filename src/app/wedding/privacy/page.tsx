@@ -75,7 +75,7 @@ export default function WeddingPrivacyPage() {
 
           <Section title="How Wedding uses it">
             <p>
-              Only to provide Wedding&rsquo;s features to you and your partner: to
+              To provide Wedding&rsquo;s features to you and your partner: to
               build a private planning memory from your chosen emails and files,
               to suggest tasks and dates with links to their sources, to sign
               you in, and to send the notifications you turn on.
@@ -96,6 +96,17 @@ export default function WeddingPrivacyPage() {
               </a>
               , including the Limited Use requirements. Data from Gmail and
               Google Drive is never used to train generalized AI models.
+            </p>
+            <p>
+              <strong>With your separate consent.</strong> Settings has a
+              Learning consent, which is off unless you accept it. If you
+              accept, Wedding may use what you do in the app (the tasks you add,
+              your edits, which suggestions you accept or decline, and the dates
+              you set) to improve Wedding for all couples, including by training
+              AI models. It never uses the content of your email or files, or
+              text Wedding made from them, for this. You can withdraw it in
+              Settings at any time. Withdrawing stops future use, but a model
+              already trained cannot be guaranteed to forget what it learned.
             </p>
           </Section>
 
