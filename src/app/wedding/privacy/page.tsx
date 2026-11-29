@@ -57,9 +57,11 @@ export default function WeddingPrivacyPage() {
           <Section title="What Wedding reads">
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                <strong>Gmail</strong>, read-only. Wedding reads only the
-                messages under the Gmail label you pick in its settings. It
-                cannot send, change or delete email.
+                <strong>Gmail</strong>, read-only. Wedding reads the content
+                only of messages under the Gmail label you pick in its
+                settings. To notice new or changed mail, it checks the IDs and
+                labels of your mailbox&rsquo;s recent changes, never their
+                content. It cannot send, change or delete email.
               </li>
               <li>
                 <strong>Google Drive</strong>, only the files you choose in
@@ -113,8 +115,8 @@ export default function WeddingPrivacyPage() {
           <Section title="Shared with your partner">
             <p>
               A wedding workspace is shared. The partner you invite sees its
-              tasks and suggestions, including the short excerpts of email and
-              file text that each suggestion cites.
+              tasks and suggestions, including links to the emails and files
+              each suggestion cites.
             </p>
           </Section>
 
@@ -166,7 +168,9 @@ export default function WeddingPrivacyPage() {
               <li>
                 When you disconnect Google in Settings, Wedding deletes the
                 email and file text it stored from that account and the memory
-                built from it. Tasks you already accepted stay on your list.
+                built from it. Tasks you already accepted stay on your list;
+                suggestions not yet reviewed stay until the next refresh
+                replaces them.
               </li>
               <li>
                 Deleting the wedding workspace in Settings deletes everything in
