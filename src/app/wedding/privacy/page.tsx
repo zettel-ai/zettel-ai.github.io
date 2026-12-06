@@ -37,7 +37,7 @@ export default function WeddingPrivacyPage() {
               Privacy policy
             </h1>
             <p className="mt-5 max-w-3xl text-lg leading-8 text-on-surface-variant">
-              Last updated 28 November 2026.
+              Last updated 6 December 2026.
             </p>
           </div>
         </section>
@@ -57,11 +57,29 @@ export default function WeddingPrivacyPage() {
           <Section title="What Wedding reads">
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                <strong>Gmail</strong>, read-only. Wedding reads the content
-                only of messages under the Gmail label you pick in its
-                settings. To notice new or changed mail, it checks the IDs and
-                labels of your mailbox&rsquo;s recent changes, never their
-                content. It cannot send, change or delete email.
+                <strong>Gmail</strong>. Wedding reads the content only of
+                messages under the Gmail label you pick in its settings. To
+                notice new or changed mail, it checks the IDs and labels of your
+                mailbox&rsquo;s recent changes, never their content. Connecting
+                Gmail asks Google for its &ldquo;Read, compose, and send emails
+                from your Gmail account&rdquo; permission, because adding a
+                label to an email needs it. Wedding uses that permission only
+                to add labels, as described next. It never sends, deletes or
+                edits email.
+              </li>
+              <li>
+                <strong>Find wedding emails for me</strong>, off unless you
+                turn it on in Settings. While it is on, Wedding reads who each
+                email is from, who it is to and its subject line, for mail from
+                the period you choose (at most a year back) and for new mail. It
+                does not open those emails. Emails that are clearly about your
+                wedding get your chosen label and a second label, &ldquo;Zettel
+                Wedding Tag&rdquo;, so you can see what Wedding added. From then
+                on they are read and used like emails you label yourself.
+                Wedding does not keep the sender, recipients or subject of
+                emails it leaves unlabelled. Turning it off stops it; labels it
+                added stay until you remove them in Gmail, and removing the
+                label from an email there stops Wedding using that email.
               </li>
               <li>
                 <strong>Google Drive</strong>, only the files you choose in
@@ -133,7 +151,10 @@ export default function WeddingPrivacyPage() {
               </li>
               <li>
                 <strong>Anthropic</strong> reads email and file text to pick out
-                wedding facts and to write suggestions.
+                wedding facts and to write suggestions. When Find wedding
+                emails for me is on, it also receives who each email is from
+                (for mail you sent, who it is to) and its subject line, to judge
+                whether the email is about your wedding.
               </li>
               <li>
                 <strong>OpenAI</strong> turns short pieces of that text into
@@ -141,7 +162,7 @@ export default function WeddingPrivacyPage() {
               </li>
               <li>
                 <strong>Nango</strong> holds the Google access you grant and
-                passes Wedding&rsquo;s read requests to Google.
+                passes Wedding&rsquo;s requests to Google.
               </li>
               <li>
                 <strong>Expo</strong>, with Apple and Google, delivers
